@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+.venice-chrome-profile/
+*.log
+ui/_cvstub.js
+ui/_preview.html
